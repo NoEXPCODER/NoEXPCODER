@@ -8,9 +8,9 @@ I build AI agent systems around real small-business problems, wire them to live 
 
 | Result | Caveat |
 |---|---|
-| **7 → 18** web orders a week for a restaurant client (launch week to the week of Nov 14, 2026) | Launch-window baseline; not yet reconciled to Stripe |
-| **185** Google Ads conversions in 30 days at **$12.13** each (prior 30 days: 150 at $11.90) | Conversions are taps and calls, not confirmed bookings |
-| **147 → 249** Google clicks per 28 days | About 55% are Google-profile taps; not claimed as SEO lift |
+| **174** web orders and **$6,176** in sales for a restaurant client (Oct 14 - Dec 16, 2026); +35% orders in the last 28 days vs the 28 before (89 vs 66); 66% via Google profile links | Website orders only; order counter, not yet reconciled to Stripe |
+| **186** Google Ads conversions in 30 days, cost per conversion down **11%** ($13.13 to $11.63, Nov 17 - Dec 16 vs prior 30 days); 295 since Oct 28 | Conversions are taps and calls, not confirmed bookings |
+| **295** merged pull requests on the salon site since Apr 24 (193 since Oct 1); **1,131** commits across my repositories in 2026, mostly agent-written, all reviewed by me | Built with AI agents; I review and merge |
 
 #### What I run
 
